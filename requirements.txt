@@ -1,7 +1,5 @@
-Flask
-Flask-Migrate
-Flask-SQLAlchemy
-flask_wtf
-psycopg2
-python-dotenv
-SQLAlchemy
+streamlit
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
